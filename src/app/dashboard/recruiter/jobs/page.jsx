@@ -4,6 +4,8 @@ import { Table, Chip, Button, Tooltip } from "@heroui/react";
 
 import { Eye, Edit2, Trash2 } from "lucide-react"; 
 
+export const dynamic = 'force-dynamic';
+
 const RecruiterJobs = async () => {
     const companyId = 'company_123'; 
     const jobs = await getCompanyJobs(companyId) || []; 
